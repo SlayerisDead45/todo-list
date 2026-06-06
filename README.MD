@@ -26,3 +26,4 @@ DELETE /api/tasks/:id   - delete a task
 
 - connecting mongodb took some time to get the connection string right
 - had to use cors so the react frontend could talk to the backend
+- Could'nt test using postman , so used thunder client its equivalent , which is an extension available in vs code . 
